@@ -4,19 +4,37 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+/* Nav item hover styling */
+.nav-item a:hover {
+    color: blue;
+}
+
+/* Body styling */
+body {
+    background-color: silver;
+}
+
 /* Hero section styling */
 .hero {
     width: 100%;
-    background-image: url('../images/hero.svg');
+    background-image: url('../images/hero.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    position: relative;
+    color: white;
 }
+
+/* Badge styling */
+.badge-tag {
+    background-color: deepskyblue;
+}
+
 /* About section text styling */
 .about-text {
     text-align: justify;
 }
+
 /* Card text styling */
 .card-text {
     text-align: justify;
