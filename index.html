@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Subitha S | Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <!-- Navigation menu starts -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Subitha</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Navigation menu ends -->
+    </header>
+    <main>
+        <!-- Hero section starts -->
+        <section class="hero text-center align-content-center vh-100">
+            <div class="container" id="home">
+                <h1 class="fw-bold display-4 mb-4">Hi, I’m Subitha S</h1>
+                <h2 class="display-6 mb-4">MERN Full Stack Developer | IT Analyst</h2>
+                <p class="lead mb-4">A passionate developer about building scalable, high-performance web applications
+                    with smooth user experiences. Seeking a role in an innovative company where I can apply my skills in
+                    both front-end and back-end development to create efficient, user-friendly solutions that grow with
+                    business needs.</p>
+                <a href="#" class="btn btn-info btn-outline-dark">Download Resume</a>
+            </div>
+        </section>
+        <!-- Hero section ends -->
+        <!-- About section starts -->
+        <section class="py-5">
+            <div class="container text-center" id="about">
+                <h3 class="mb-5">About Me</h3>
+                <div class="row">
+                    <div class="col-12 col-md-6">
+                        <p class="about-text lead">
+                            I am a technology professional with over 7 years of overall experience across implementation
+                            support, accessibility engineering, and development. PowerShell Developer with 1 year of
+                            hands-on development experience and over 6 years of overall IT experience, and having a
+                            strong interest in MERN Full Stack development. I am now actively seeking oppurtunities as a
+                            MERN Full Stack Developer. I am continuously learning and I enjoy building web applications
+                            using clean, semantic HTML5 foundations combined with modern JavaScript technologies.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <img src="images/my_pic.png" alt="Profile Picture">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About section ends -->
+        <!-- Services section starts -->
+        <section class="py-5">
+            <div class="container text-center" id="services">
+                <h3 class="mb-5">Projects</h3>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 d-flex mb-5">
+                        <div class="card shadow">
+                            <img src="images/project_image_1.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h4 class="card-title">MERN Full Stack Developer</h4>
+                                <p class="card-text lead">I have worked on developing responsive user interactions using
+                                    React, structured backend services using Node.js and Express.js, and data handling
+                                    using MongoDB.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 d-flex mb-5">
+                        <div class="card shadow">
+                            <img src="images/project_image_4.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h4 class="card-title">PowerShell Developer</h4>
+                                <p class="card-text lead">One year of experience in developing and maintaining
+                                    PowerShell scripts for automation, task
+                                    optimization, and system-level operations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 d-flex mb-5">
+                        <div class="card shadow">
+                            <img src="images/project_image_3.jpg" class="card-img-top" alt="">
+                            <div class="card-body">
+                                <h4 class="card-title">Accessibility Specialist</h4>
+                                <p class="card-text lead">Two+ years of experience in accessibility testing and
+                                    compliance, ensuring appliations meet WCAG standards and usability guidelines.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services section ends -->
+        <!-- Contact section starts -->
+        <section class="py-5">
+            <div class="container" id="contact">
+                <h3 class="text-center mb-5">Contact</h3>
+                <form>
+                    <div class="form-group mb-4">
+                        <label for="name">Name</label>
+                        <input type="name" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group mb-4">
+                        <label for="email">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group" mb-4>
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control  mb-4" placeholder="Enter your message"
+                            name="message" rows="5" maxlength="250" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </section>
+        <!-- Contact section ends -->
+    </main>
+    <footer class="container text-center border-top">
+        <p>&copy; 2026 Subitha S. All rights reserved.</p>
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
